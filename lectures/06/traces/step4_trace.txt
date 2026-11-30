@@ -1,0 +1,16 @@
+[server] glossary: コマンドで起動（uv run python -m app.mcp_server）
+[server] fetch: コマンドで起動（uvx mcp-server-fetch==2026.11.11 --no-readability-js）
+[server] aws: URL に接続（https://knowledge-mcp.global.api.aws）
+[model] gemini-3.5-flash-lite
+[tools] MCP サーバー（app\mcp_servers.json）
+Amazon S3のバージョニングは、同じバケット内でオブジェクトの複数のバリエーション（異なるバージョン）を保持し、誤った上書きや削除からデータを保護して復元できるようにする機能です。
+
+---
+関連する回：AIエンジニアリング講座（AIE2026）のAWS関連回
+
+--- trace ---
+[tool call]   aws_aws___search_documentation({'search_phrase': 'Amazon S3 バージョニング', 'topics': ['general']})
+[tool return] aws_aws___search_documentation -> {'content': {'result': [{'rank_order': 1, 'title': 'Why do I get a 200 response with "InternalError" or "SlowDown" for c…
+[tool call]   aws_aws___search_documentation({'topics': ['general'], 'search_phrase': 'Versioning configuration Amazon S3 bucket features'})
+[tool return] aws_aws___search_documentation -> {'content': {'result': [{'rank_order': 1, 'title': 'Managing resources effectively on Amazon S3 using AWS CloudFormation…
+[usage] 入力 11,391 tokens / 出力 136 tokens / モデル応答 3 回
